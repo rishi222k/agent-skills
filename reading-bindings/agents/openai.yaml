@@ -1,0 +1,7 @@
+interface:
+  display_name: "Reading Bindings"
+  short_description: "Bind book excerpts to interpretation and reflection"
+  default_prompt: "Use $reading-bindings to turn my ebook and reading discussions into excerpt-bound notes."
+
+policy:
+  allow_implicit_invocation: true
